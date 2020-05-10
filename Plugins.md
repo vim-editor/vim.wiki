@@ -1,17 +1,40 @@
 # Vim Plugins
 
-- [vim-rainbow]
-- [vim-cheat40]
-- [coc.nvim](https://github.com/neoclide/coc.nvim)
-- [nerd-tree]
-- [nerd-commenter]
-- [gruvbox-material](https://www.vim.org/scripts/script.php?script_id=5814)
-- [vim-airline]()
+## vim-rainbow
+- parentheses
+- https://vimawesome.com/plugin/rainbow
+
+## vim-cheat40
+- vim commands cheat-sheet
+
+## [coc.nvim](https://github.com/neoclide/coc.nvim)
+- 
+
+## nerd-tree
+- navigation
+- https://github.com/scrooloose/nerdtree
+
+## ctrlp.vim
+- find file
+- https://github.com/kien/ctrlp.vim
+
+## [nerd-commenter]
+
+
+## [gruvbox-material](https://www.vim.org/scripts/script.php?script_id=5814)
+- themes, colors
+
+## [vim-airline]()
   - [vim-airline-themes](https://github.com/vim-airline/vim-airline-themes)
-- [fzf]
-- [taglist](http://vim-taglist.sourceforge.net/manual.html)
-- [gitgutter]
-- [killersheep]
+
+## [fzf]
+## [taglist](http://vim-taglist.sourceforge.net/manual.html)
+## [gitgutter]
+- git
+
+## [killersheep]
+- relax
+
 
 - resources:
   - https://opensource.com/article/20/2/how-install-vim-plugins
