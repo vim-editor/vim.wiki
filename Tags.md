@@ -17,3 +17,14 @@ ctrl-w T||If current file is part of a split view, then open currently selected 
 ## Rearrange
 - tabmove \<number\> : move current tab to position \<number\>
 - tabmove : move current tab to the end
+
+## .vimrc 
+```
+   #Better tab experience - from https://webdevetc.com/
+     
+   map <leader>tn :tabnew<cr>
+   map <leader>t<leader> :tabnext
+   map <leader>tm :tabmove
+   map <leader>tc :tabclose<cr>
+   map <leader>to :tabonly<cr>
+```
