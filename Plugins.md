@@ -1,8 +1,36 @@
 # Vim Plugins
 
-## vim-rainbow
+## Navigation
+### nerd-tree
+- navigation
+- https://github.com/scrooloose/nerdtree
+
+### ctrlp.vim
+- find file
+- https://github.com/kien/ctrlp.vim
+- customization:
+  - to ignore files or directories
+```
+# .vimrc
+set wildignore+=*/target/*
+```
+
+## Git
+
+### gitgutter
+
+### Fugitive
+https://github.com/tpope/vim-fugitive
+
+## Code
+### vim-rainbow
 - parentheses
 - https://vimawesome.com/plugin/rainbow
+
+### Deoplete
+- Code Completion
+- https://github.com/Shougo/deoplete.nvim
+
 
 ## vim-cheat40
 - vim commands cheat-sheet
@@ -12,19 +40,6 @@
 ## [coc.nvim](https://github.com/neoclide/coc.nvim)
 - 
 
-## nerd-tree
-- navigation
-- https://github.com/scrooloose/nerdtree
-
-## ctrlp.vim
-- find file
-- https://github.com/kien/ctrlp.vim
-- customization:
-  - to ignore files or directories
-```
-# .vimrc
-set wildignore+=*/target/*
-```
 
 ## [nerd-commenter]
 
@@ -37,8 +52,6 @@ set wildignore+=*/target/*
 
 ## [fzf]
 ## [taglist](http://vim-taglist.sourceforge.net/manual.html)
-## [gitgutter]
-- git
 
 ## [killersheep]
 - relax
