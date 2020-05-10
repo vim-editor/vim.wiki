@@ -17,6 +17,12 @@
 ## ctrlp.vim
 - find file
 - https://github.com/kien/ctrlp.vim
+- customization:
+  - to ignore files or directories
+```
+# .vimrc
+set wildignore+=*/target/*
+```
 
 ## [nerd-commenter]
 
