@@ -3,7 +3,12 @@
 ## Preinstalled
 
 - /usr/bin/vim
-- usually outdated
+- /usr/local/bin/vim 
+
+Check version
+```
+$ vim --version
+```
 
 ## Building from sources (Recommended)
 
