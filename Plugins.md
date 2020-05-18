@@ -1,5 +1,18 @@
 # Vim Plugins
 
+## Default Set
+
+- coc.nvim
+- ctrlp.vim
+- [nerdtree](https://github.com/preservim/nerdtree)
+- [nerd-tree-git-plugin](https://github.com/Xuyuanp/nerdtree-git-plugin)
+- taglist
+- grubbox-material
+- vim-airline
+- vim-airline-themes
+- vim-gitgutter
+- vim-rainbow
+
 ## Navigation
 ### nerd-tree
 - navigation
