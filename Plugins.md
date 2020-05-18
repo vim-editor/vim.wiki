@@ -7,8 +7,8 @@
 - [ctrlp.vim](https://github.com/kien/ctrlp.vim)
 - [nerdtree](https://github.com/preservim/nerdtree)
 - [nerd-tree-git-plugin](https://github.com/Xuyuanp/nerdtree-git-plugin)
-- taglist
 - [gruvbox](https://github.com/morhetz/gruvbox)
+- [gruvbox-material]
 - [vim-airline](https://github.com/vim-airline/vim-airline)
    - [vim-airline-themes](https://github.com/vim-airline/vim-airline-themes)
 - [vim-gitgutter](https://github.com/airblade/vim-gitgutter)
