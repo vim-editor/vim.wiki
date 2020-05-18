@@ -13,6 +13,7 @@
    - [vim-airline-themes](https://github.com/vim-airline/vim-airline-themes)
 - [vim-gitgutter](https://github.com/airblade/vim-gitgutter)
 - [vim-rainbow](https://github.com/luochen1990/rainbow)
+- [taglist](https://github.com/yegappan/taglist)
 
 ## Navigation
 ### nerd-tree
