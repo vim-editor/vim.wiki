@@ -3,13 +3,14 @@
 ## Default Set
 
 - coc.nvim
+  - [coc-metals](https://github.com/ckipp01/coc-metals)
 - ctrlp.vim
 - [nerdtree](https://github.com/preservim/nerdtree)
 - [nerd-tree-git-plugin](https://github.com/Xuyuanp/nerdtree-git-plugin)
 - taglist
 - grubbox-material
-- vim-airline
-- vim-airline-themes
+- [vim-airline](https://github.com/vim-airline/vim-airline)
+   - [vim-airline-themes](https://github.com/vim-airline/vim-airline-themes)
 - vim-gitgutter
 - vim-rainbow
 
