@@ -2,17 +2,18 @@
 
 ## Default Set
 
-- coc.nvim
+- [coc.nvim]
   - [coc-metals](https://github.com/ckipp01/coc-metals)
 - [ctrlp.vim](https://github.com/kien/ctrlp.vim)
 - [nerdtree](https://github.com/preservim/nerdtree)
-- [nerd-tree-git-plugin](https://github.com/Xuyuanp/nerdtree-git-plugin)
+   - [nerd-tree-git-plugin](https://github.com/Xuyuanp/nerdtree-git-plugin)
 - [gruvbox](https://github.com/morhetz/gruvbox)
-- [gruvbox-material]
 - [vim-airline](https://github.com/vim-airline/vim-airline)
    - [vim-airline-themes](https://github.com/vim-airline/vim-airline-themes)
+   - [gruvbox-material] # gruvbox style for airline
+   - [vim-fugitive](https://github.com/tpope/vim-fugitive) # git branch in airline
 - [vim-gitgutter](https://github.com/airblade/vim-gitgutter)
-- [vim-rainbow](https://github.com/luochen1990/rainbow)
+- [vim-rainbow](https://github.com/luochen1990/rainbow) #  parentheses
 - [taglist](https://github.com/yegappan/taglist)
 
 ## Navigation
